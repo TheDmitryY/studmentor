@@ -1,0 +1,3 @@
+class ExceptionDomain(Exception):
+    pass
+
